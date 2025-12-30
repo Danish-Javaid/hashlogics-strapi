@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_blog_sections",
+  "info": {
+    "displayName": "blog-section",
+    "icon": "stack"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "blocks",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "videos",
+        "audios",
+        "files"
+      ]
+    }
+  },
+  "config": {}
+}
