@@ -29,6 +29,20 @@
       "required": false,
       "default": false
     },
+    "featuredImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "readTime": {
+      "type": "integer",
+      "default": 5
+    },
     "author": {
       "type": "relation",
       "relation": "manyToOne",
